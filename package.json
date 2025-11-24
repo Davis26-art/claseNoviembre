@@ -1,0 +1,22 @@
+{
+  "name": "carpetagit",
+  "version": "1.0.0",
+  "description": "Carpeta donde tengo un archivo js basico 'Hola Mundo'",
+  "main": "arch-1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Davis26-art/claseNoviembre.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Davis26-art/claseNoviembre/issues"
+  },
+  "homepage": "https://github.com/Davis26-art/claseNoviembre#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
